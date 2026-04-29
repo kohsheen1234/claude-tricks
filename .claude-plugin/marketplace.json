@@ -1,0 +1,27 @@
+{
+  "name": "claude-tricks",
+  "description": "A collection of skills that teach Claude new tricks",
+  "owner": {
+    "name": "christyjacob4"
+  },
+  "plugins": [
+    {
+      "name": "claude-tricks",
+      "description": "A collection of skills that teach Claude new tricks.",
+      "source": "./",
+      "strict": true,
+      "skills": [
+        "./skills/code-explainer",
+        "./skills/auto-research",
+        "./skills/alphaxiv-paper-lookup",
+        "./skills/guided-learning",
+        "./skills/frontend-design",
+        "./skills/investigate",
+        "./skills/debug",
+        "./skills/opentui",
+        "./skills/slide-deck",
+        "./skills/pdf"
+      ]
+    }
+  ]
+}
